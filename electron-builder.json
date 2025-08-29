@@ -1,0 +1,82 @@
+{
+  "appId": "com.cvmanager.pro",
+  "productName": "CV Manager Pro",
+  "description": "A comprehensive CV management system for uploading, processing, and managing resumes",
+  "copyright": "Copyright © 2025 CV Manager Pro",
+  "directories": {
+    "output": "build"
+  },
+  "files": [
+    "client/dist/**/*",
+    "dist/**/*",
+    "electron.js",
+    "node_modules/**/*",
+    "!node_modules/.cache/**/*",
+    "!node_modules/.vite/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "server",
+      "to": "server",
+      "filter": ["**/*"]
+    },
+    {
+      "from": "shared",
+      "to": "shared",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.ico",
+    "publisherName": "CV Manager Pro",
+    "verifyUpdateCodeSignature": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "installerIcon": "assets/icon.ico",
+    "uninstallerIcon": "assets/icon.ico",
+    "installerHeaderIcon": "assets/icon.ico",
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "CV Manager Pro"
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ],
+    "icon": "assets/icon.icns",
+    "category": "public.app-category.productivity"
+  },
+  "linux": {
+    "target": [
+      {
+        "target": "AppImage",
+        "arch": ["x64"]
+      },
+      {
+        "target": "deb",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.png",
+    "category": "Office"
+  },
+  "portable": {
+    "artifactName": "CV-Manager-Pro-Portable.exe"
+  }
+}

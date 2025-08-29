@@ -1,0 +1,22 @@
+Icon Files for CV Manager Pro Desktop App
+
+To add custom icons to your desktop application, place the following files in this directory:
+
+Required Icon Files:
+- icon.png (256x256 pixels) - For Linux and general use
+- icon.ico (256x256 pixels) - For Windows executable
+- icon.icns (512x512 pixels) - For macOS application
+
+Recommended Sizes:
+- 16x16, 32x32, 48x48, 128x128, 256x256 pixels
+
+If no custom icons are provided, Electron will use default application icons.
+
+You can create these icons from your CV Manager Pro logo or use any professional business icon that represents document/CV management.
+
+Tools for creating icons:
+- Online: favicon.io, iconverticons.com
+- Software: GIMP, Photoshop, Sketch
+- Free icons: icons8.com, flaticon.com
+
+Once you add your custom icons, update the paths in electron-builder.json if needed.
